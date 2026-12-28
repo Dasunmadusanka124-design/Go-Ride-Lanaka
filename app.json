@@ -1,1 +1,18 @@
 
+
+{
+  "expo": {
+    "name": "GO RIDE LANKA",
+    "slug": "go-ride-lanka",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.goridelanka.app"
+    }
+  }
+}
